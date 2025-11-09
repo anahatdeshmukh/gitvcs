@@ -1,0 +1,23 @@
+cd "/Users/anahatdeshmukh/Downloads/WT Practicals/video practicle angular wt/userApp/backend" && npm start
+
+cd "/Users/anahatdeshmukh/Downloads/WT Practicals/video practicle angular wt/userApp" && npm start
+
+cd "/Users/anahatdeshmukh/Downloads/WT Practicals/video practicle angular wt/userApp" && npm start
+
+
+
+Perfect! Your Angular project is now running successfully! 🎉
+
+Both servers are up and running:
+
+✅ Backend API Server: Running at http://localhost:3000 (MongoDB connected)
+
+✅ Frontend Angular App: Running at http://localhost:4200
+
+You can now:
+
+Access your app at: http://localhost:4200
+The API endpoints are available at: http://localhost:3000/api/users
+
+
+
